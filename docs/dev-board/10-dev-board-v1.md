@@ -28,6 +28,8 @@ test, and peripheral interfaces for validation.
 | DB-12 | S | The carrier board SHOULD accept power from a bench supply as well as USB-C, without a battery, for lab use. |
 | DB-13 | C | The carrier board COULD include a simple status LED and reset button for lab ergonomics. |
 
+All GPDB-1 hardware SHALL meet the open-source manufacturing and sourcing requirements in `docs/requirements/40-manufacturing-sourcing.md` (MFG-01..MFG-09): parts from publicly available suppliers, no vendor lock-in, no NDAs.
+
 ## Explicitly out of scope for GPDB-1
 
 - Battery charging / PMIC optimization and power management (later milestone).

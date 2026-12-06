@@ -42,6 +42,20 @@ Weaver-throttled disk-encryption key derivation (SEC-04).
 | Modem diag | USB/SDIO header to baseband | DB-07: cellular bring-up and validation (PH-01..PH-03). |
 | Status LED + reset | GPIO LED, tactile reset | DB-13: lab ergonomics; also visual boot-state indication during SEC-01 tests. |
 
+## Sourcing and availability (open-source constraint)
+
+This project is open source: everything on the carrier board must be buyable by
+anyone from publicly listed suppliers, no NDAs, no vendor lock-in (see
+`docs/requirements/40-manufacturing-sourcing.md`, MFG-01..MFG-06). All parts above
+are active-lifecycle jellybean components available from at least two of
+Digi-Key / Mouser / LCSC in single quantities; alternates are noted inline
+(e.g. CYPD3177 for the PD controller, FT232R for the USB-UART bridge).
+
+The one deliberate exception is the compute module (MFG-07): Google does not sell
+Pixel mainboards as components, so GPDB-1 sources a retail, factory-unlocked,
+non-carrier Pixel 9 (8/8a/10 as drop-in alternates) and repurposes its mainboard.
+Carrier-locked SKUs are unusable because OEM unlocking is disabled.
+
 ## What we deliberately did not select
 
 - No custom SoC, no third-party Android SoC: none meet the GrapheneOS hardware bar
